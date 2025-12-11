@@ -1,0 +1,337 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ======= NAVBAR ======= */
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    box-sizing: border-box;
+    background: #ffffffd9;
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #ccc;
+}
+
+.navbar .logo {
+    font-size: 1.4rem;
+    color: #003366;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+     flex-wrap: wrap;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #ff4d4d;
+}
+
+
+/* ======= HERO BANNER ======= */
+.hero {
+    width: 100%;
+    height: 450px;
+    background-image: url("Photos/flood.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 70px;
+    overflow: hidden;
+    overflow: hidden;
+  }
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.3)
+    );
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+    text-align: left;
+    padding-left: 80px;
+     max-width: 100%;
+}
+
+
+.hero h1 {
+    font-size: 3.8rem;
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.9);
+}
+
+
+.hero h2 {
+    margin-top: 15px;
+    font-size: 1.4rem;
+    font-weight: 400;
+    opacity: 0.9;
+    color: #f1f1f1;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 520px;
+    opacity: 0.95;
+}
+
+
+
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background-color: #ff4d4d;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #cc0000;
+    transform: translateY(-3px);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* ======= DISASTER SECTION ======= */
+.disaster-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.disaster-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.disaster-img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.disaster-img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.checklist-link {
+    text-align: center;
+}
+
+
+/* ======= INFO SECTION ======= */
+.info-section {
+    padding: 40px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.info-section h3 i {
+    color: #ff4d4d;
+    margin-right: 8px;
+}
+
+.info-section p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    padding: 10px;
+  }
+
+  /* HERO SECTION TEXT */
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  /* DISASTER CARDS */
+  .disaster-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* GENERAL PADDING FIX */
+  section {
+    padding: 20px;
+  }
+
+}
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: block;
+    padding: 10px;
+  }
+
+  /* HERO SECTION TEXT */
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  /* DISASTER CARDS */
+  .disaster-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* GENERAL PADDING FIX */
+  section {
+    padding: 20px;
+  }
+
+}
+
+/* ============================
+      FOOTER STYLING
+============================ */
+
+.site-footer {
+    background-color: #0a2a57; /* Navy Blue */
+    color: white;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-section h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.footer-section p,
+.footer-section li {
+    font-size: 1rem;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-section li {
+    margin-bottom: 6px;
+}
+
+.footer-section a {
+    color: #d9e6ff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.footer-section a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}

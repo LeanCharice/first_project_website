@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Checklist</title>
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <!-- CSS -->
+    <link href="emergency.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ✅ NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🚨 Emergency Ready</div>
+    <div class="nav-links">
+        <a href="#go-bag"><i class="fa-solid fa-bag-shopping"></i> Go-Bag</a>
+        <a href="#hotlines"><i class="fa-solid fa-phone"></i> Hotlines</a>
+        <a href="#wellness"><i class="fa-solid fa-heart-pulse"></i> Wellness Check</a>
+    </div>
+</nav>
+
+<!-- ✅ HERO -->
+<header class="hero">
+    <h1>Emergency Checklist</h1>
+    <p>Everything you need in a disaster</p>
+</header>
+
+<!-- ✅ GO BAG -->
+<section id="go-bag" class="card-section">
+    <h2><i class="fa-solid fa-bag-shopping"></i> Emergency Go-Bag</h2>
+    <div class="checklist-grid">
+        <label><input type="checkbox"> Flashlight</label>
+        <label><input type="checkbox"> First-Aid Kit</label>
+        <label><input type="checkbox"> Batteries</label>
+        <label><input type="checkbox"> Clothes</label>
+        <label><input type="checkbox"> Ready-to-eat Food</label>
+        <label><input type="checkbox"> Portable Radio</label>
+        <label><input type="checkbox"> Whistle</label>
+        <label><input type="checkbox"> Powerbank</label>
+        <label><input type="checkbox"> Important Documents</label>
+        <label><input type="checkbox"> Multi-tool / Knife</label>
+        <label><input type="checkbox"> Personal Medicine</label>
+    </div>
+</section>
+
+<!-- ✅ HOTLINES -->
+<section id="hotlines" class="card-section dark">
+    <h2><i class="fa-solid fa-phone"></i> National Emergency Hotlines</h2>
+
+    <div class="hotline-cards">
+        <div class="hotline-card">
+            <h3>🚔 Police</h3>
+            <p>117 / (02) 8722-0650</p>
+        </div>
+        <div class="hotline-card">
+            <h3>🔥 Fire</h3>
+            <p>(02) 8426-0219</p>
+        </div>
+        <div class="hotline-card">
+            <h3>⛑ Red Cross</h3>
+            <p>143 / (02) 8790-2300</p>
+        </div>
+        <div class="hotline-card">
+            <h3>🌪 NDRRMC</h3>
+            <p>(02) 8911-5061</p>
+        </div>
+    </div>
+</section>
+
+<!-- ✅ WELLNESS FORM -->
+<section id="wellness" class="form-section">
+    <h2><i class="fa-solid fa-heart-pulse"></i> Disaster Wellness Check</h2>
+
+    <form class="wellness-form">
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" required>
+        </div>
+
+        <div class="form-group">
+            <label>Age</label>
+            <input type="number" min="1" max="120">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email">
+        </div>
+
+        <div class="form-group">
+            <label>Current Location</label>
+            <textarea rows="2"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Type of Disaster</label>
+            <select>
+                <option value="" disabled selected>Select an option</option>
+                <option>Typhoon</option>
+                <option>Earthquake</option>
+                <option>Fire</option>
+                <option>Flood</option>
+                <option>Others</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Physical Condition</label>
+            <div class="radio-group">
+                <label><input type="radio" name="cond"> Fine</label>
+                <label><input type="radio" name="cond"> Injured</label>
+                <label><input type="radio" name="cond"> Need Assistance</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Mental & Emotional State</label>
+            <select>
+                <option value="" disabled selected>Select an option</option>
+                <option>Calm</option>
+                <option>Stressed</option>
+                <option>Anxious</option>
+                <option>Need Support</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Additional Concerns</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <button class="submit-btn">Submit Response</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Emergency Checklist | Stay Safe</p>
+</footer>
+
+</body>
+</html>

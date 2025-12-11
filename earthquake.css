@@ -1,0 +1,222 @@
+/* --------------------------------------------------
+   GLOBAL STYLES — EARTH TONE + FORMAL + CLEAN
+-------------------------------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    background-color: #F5EFE6; /* light earth beige */
+    color: #4A3B32; /* deep earth brown */
+}
+
+/* Smooth spacing for the whole page */
+section, .timeline {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* --------------------------------------------------
+   HERO BANNER — clean and government-style
+-------------------------------------------------- */
+.earthquake-hero {
+    background: url("Photos/fissure.jpg") center/cover no-repeat;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+    background-blend-mode: multiply;
+    background-color: rgba(70, 50, 40, 0.6);
+}
+
+.earthquake-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.earthquake-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* --------------------------------------------------
+   SECTION TITLES
+-------------------------------------------------- */
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #6E4B3A;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+/* --------------------------------------------------
+   CONTENT SECTIONS
+-------------------------------------------------- */
+.content-section p {
+    font-size: 1.05rem;
+    max-width: 900px;
+}
+
+/* --- IMPROVED EARTHQUAKE DIAGRAM STYLING --- */
+
+.section-image {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    display: block;
+
+    /* Aesthetic improvements */
+    border-radius: 18px;
+    border: 4px solid #e8dcc7; /* soft earth-tone frame */
+    
+    /* Depth effect */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+    /* Prevent flat appearance */
+    object-fit: cover;
+    background-color: #f0e8dd;
+
+    /* Smooth hover effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subheading-earthquake {
+    font-size: 1.2rem;
+    font-weight: 620;
+    color: #6E4B3A; /* earth-tone dark brown */
+    margin-top: -50px;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+
+/* --------------------------------------------------
+   INFORMATIVE BOXES (for causes explanations)
+-------------------------------------------------- */
+.tip-box {
+    background-color: #EFE5D8;
+    padding: 12px 16px;
+    border-left: 4px solid #A67C52;
+    border-radius: 6px;
+    margin: 8px 0 20px;
+    max-width: 850px;
+}
+/* --------------------------------------------------
+   THREE-COLUMN EARTHQUAKE SAFETY CARDS
+-------------------------------------------------- */
+
+.eq-safety-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.eq-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.eq-card {
+    flex: 1;
+    background: #7A4E32; /* rich coffee brown */
+    color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+
+.eq-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.eq-card ul {
+    padding-left: 20px;
+}
+
+.eq-card li {
+    margin: 10px 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .eq-columns {
+        flex-direction: column;
+    }
+}
+
+/* --------------------------------------------------
+   LIST STYLING — clean + professional
+-------------------------------------------------- */
+ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+/* HISTORY SECTION (No Timeline, Clean Government Layout) */
+.history-section {
+    padding: 40px 0;
+    border-top: 2px solid #CBB8A0;
+}
+
+.history-item {
+    background: #EFE7DC;         /* soft earth tone */
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+    border-left: 6px solid #8B6A4A; 
+}
+
+.history-item h3 {
+    margin: 0 0 8px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #4A3B32;
+}
+
+.history-item p {
+    margin: 0;
+    font-size: 1rem;
+    color: #5A4A3C;
+}
+
+
+
+
+/* --------------------------------------------------
+   RESPONSIVE DESIGN
+-------------------------------------------------- */
+@media (max-width: 768px) {
+    .timeline {
+        padding-left: 90px;
+    }
+
+    .timeline::before {
+        left: 40px;
+    }
+
+    .timeline-marker {
+        left: 28px;
+    }
+
+    .earthquake-hero h1 {
+        font-size: 2.2rem;
+    }
+}

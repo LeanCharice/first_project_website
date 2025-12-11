@@ -1,0 +1,337 @@
+/* ============================================================
+   GLOBAL STYLES
+============================================================ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #222;
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+    margin: 0;
+}
+
+/* ============================================================
+   HERO BANNER
+============================================================ */
+.typhoon-hero {
+    position: relative;
+    padding: 60px 20px; /* ↓ Reduced height to match earthquake banner */
+
+    text-align: center;
+
+    /* Dark overlay + hero image */
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("Photos/satellite_typhoon.jpg") center/cover no-repeat;
+
+    border-radius: 0 0 25px 25px;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.15);
+    color: white;
+}
+
+/* Title */
+.typhoon-hero h1 {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-size: 2.8rem; /* ↓ Slightly smaller like the earthquake page */
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Subtitle */
+.typhoon-hero p {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-size: 1.2rem;
+    opacity: 0.95;
+    margin-top: 10px;
+}
+
+/* ============================================================
+   SECTION TITLES
+============================================================ */
+
+.page-title, .section-title {
+    text-align: center;
+    color: #0a4dbf;
+    margin-top: 50px;
+    font-size: 2rem;
+}
+
+/* ============================================================
+   TIPS SECTIONS (Before, During, After)
+============================================================ */
+
+.tips-container {
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.tips-box {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 35px;
+    margin: 25px auto;
+    max-width: 1100px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    border-left: 10px solid #0a4dbf;
+}
+
+.tips-box h2 {
+    font-size: 2rem;
+    color: #0a4dbf;
+    margin-bottom: 10px;
+}
+
+.tips-box h3 {
+    margin-top: 20px;
+    color: #0a4dbf;
+    font-size: 1.2rem;
+}
+
+.tips-box p {
+    margin: 6px 0;
+    padding-left: 5px;
+    font-size: 1.05rem;
+}
+
+/* Icon styling */
+.tips-box h2::before {
+    content: "⚠️ ";
+    font-size: 1.5rem;
+}
+
+.tips-box h3::before {
+    content: "✔️ ";
+    font-size: 1rem;
+}
+
+/* ============================================================
+   WHAT IS A TYPHOON (text + image side-by-side)
+============================================================ */
+
+/* ============================================================
+   WHAT IS A TYPHOON — Title centered, text + image side-by-side
+============================================================ */
+
+.typhoon-info {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.typhoon-flex {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+
+.typhoon-text {
+    flex: 1;
+}
+
+.typhoon-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.typhoon-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.typhoon-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 18px;
+    object-fit: cover;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .typhoon-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ============================================================
+   FLOOD SECTION
+============================================================ */
+
+.flood-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 50px auto;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    display: flex;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Flood photo */
+.flood-img {
+    width: 45%;
+    height: 300px;
+    border-radius: 18px;
+    background-image: url("Photos/ph_flood.jpg");
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+
+.info-text {
+    width: 55%;
+}
+
+.info-section h2 {
+    font-size: 2rem;
+    color: #0a4dbf;
+    margin-bottom: 10px;
+}
+
+.info-section h3 {
+    margin-top: 20px;
+    color: #0a4dbf;
+}
+
+.info-section p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.info-section li {
+    background: #dbe9ff;
+    padding: 10px 15px;
+    border-left: 5px solid #0a4dbf;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+/* Icons */
+.info-section h2::before { content: "🌧️ "; }
+.info-section h3::before { content: "➡️ "; }
+
+/* ===========================
+   FLOOD SECTION (NEW LAYOUT)
+=========================== */
+
+/* 2×2 Flood Grid Layout */
+.flood-grid {
+    background: white; /* cream, matching earthquake page */
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    grid-template-rows: auto auto; /* 2 rows */
+    gap: 35px 40px;
+}
+
+/* PHOTO TOP LEFT */
+.flood-grid .photo img {
+    width: 100%;
+    border-radius: 18px;
+    object-fit: cover;
+    height: 250px;
+}
+
+/* TITLE + DESCRIPTION */
+.flood-grid .description h2 {
+    font-size: 2.4rem;
+    color: #0a4dbf;
+    margin-bottom: 12px;
+}
+
+.flood-grid .description p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+/* LISTS (BOTTOM LEFT & BOTTOM RIGHT) */
+.flood-grid h3 {
+    font-size: 1.6rem;
+    color: #0a4dbf;
+    margin-bottom: 12px;
+}
+
+.flood-grid ul {
+    list-style: none;
+    padding: 0;
+}
+
+.flood-grid ul li {
+    background: #e4edff;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border-left: 5px solid #0a4dbf;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+/* Minimalist Icon Styling */
+.flood-grid h3 i {
+    margin-right: 8px;
+    color: #0a4dbf;
+}
+
+.flood-grid ul li i {
+    margin-right: 10px;
+    color: #0a4dbf;
+    font-size: 1.1rem;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+    .flood-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 900px) {
+
+    .typhoon-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .typhoon-image img {
+        max-width: 100%;
+    }
+
+    .flood-section {
+        flex-direction: column;
+    }
+
+    .flood-img {
+        width: 100%;
+    }
+
+    .info-text {
+        width: 100%;
+    }
+}
+
+.typhoon-card {
+    min-height: 480px;  /* adjust until all 3 match perfectly */
+}
+
